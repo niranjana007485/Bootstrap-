@@ -1,0 +1,46 @@
+div{
+    background-color: white;
+    margin-top: 25px;
+ }
+img{
+    padding-left: 100px;
+    padding-right: 100px;
+    width: 400px;
+}
+#main-nav{
+    /* display: flex; */
+}
+#navbarScroll{
+    margin-left: 30;
+    align-items: center;
+    padding-bottom: 30px;
+}
+#navbarScroll,li{
+    padding-left: 30px;
+
+}
+ #contact-btn {
+    display: inline-block;
+    background-color: #0d6efd; /* Bootstrap blue */
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 25px; /* curved borders */
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+    
+  }
+
+  #contact-btn:hover {
+    background-color: #0b5ed7;
+    color: #ffffff;
+  }
+  #Contact{
+    padding-left: 250px;
+
+  }
+  .carousel-inner{
+    height: 30rem;
+    width: 75%;
+    margin: 0;
+  }

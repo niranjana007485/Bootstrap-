@@ -1,0 +1,27 @@
+body{
+    background-color:red;
+    margin-top: 100px;
+    color:black;
+
+
+ }
+
+ section{
+    background-color:greenyellow;
+    margin-top: 150px;
+    padding: 100px;
+    border-radius:250px;
+    word-spacing: 25px;
+ }
+ p{
+    color:blue
+ }
+ #p1{
+    color:green
+}
+ #p2{
+    color:chocolate
+ }
+ 
+
+ 

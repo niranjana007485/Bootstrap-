@@ -1,0 +1,13 @@
+  div{
+
+    background-color:blue;
+    margin-top:auto;
+    padding:50px;
+    border-radius: 60px;
+    that square shape
+    word-spacing:125px;
+    height:60px;
+    text-align: center;
+    display:flex ;
+    gap: 50px;
+  }
